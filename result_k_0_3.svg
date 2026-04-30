@@ -1,0 +1,4 @@
+<svg width="600" height="600" viewBox="0 0 600 600" xmlns="http://www.w3.org/2000/svg">
+    <path fill="none" stroke="black" stroke-width="2" d="M 102,251 C 63.6,188.0 375.3,229.9 363,298 C 350.7,366.1 129.39999999999998,430.3 61,478 C -7.3999999999999915,525.7 6.0,448.0 135,457 C 264.0,466.0 500.9,569.8 491,508 C 481.1,446.2 140.4,314.0 102,251 "/>
+    <circle cx="102" cy="251" r="3" fill="red"/> <circle cx="363" cy="298" r="3" fill="red"/> <circle cx="61" cy="478" r="3" fill="red"/> <circle cx="135" cy="457" r="3" fill="red"/> <circle cx="491" cy="508" r="3" fill="red"/>
+    </svg>
