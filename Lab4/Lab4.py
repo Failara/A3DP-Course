@@ -56,7 +56,7 @@ def save_layer_to_pgm(layer, filename="result_middle_layer.pgm"):
     print(f"Зріз збережено у файл: {filename}")
 
 if __name__ == "__main__":
-    img_path = "image.png"
+    img_path = "Lab4\image.png"
     try:
         img_2d = np.array(Image.open(img_path).convert('L'))
     except FileNotFoundError:
